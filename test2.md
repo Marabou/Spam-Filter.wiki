@@ -1,1 +1,0 @@
-[hej](https://docs.google.com/document/d/1pAry_OfB5O5Ui9I2UM3LYndMQbSZqHu9CELsqbAJKg0/edit)
